@@ -1,0 +1,634 @@
+{
+  "contexts": [
+    {
+      "id": "daily_life",
+      "name": "Daily Life",
+      "name_vi": "Cuộc sống hằng ngày",
+      "topic_ids": [
+        "topic_01",
+        "topic_02",
+        "topic_03",
+        "topic_04",
+        "topic_05",
+        "topic_06",
+        "topic_07",
+        "topic_08",
+        "topic_09",
+        "topic_10"
+      ]
+    },
+    {
+      "id": "food_dining",
+      "name": "Food & Dining",
+      "name_vi": "Ăn uống",
+      "topic_ids": [
+        "topic_11",
+        "topic_12",
+        "topic_13",
+        "topic_14",
+        "topic_15",
+        "topic_16"
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "topic_01",
+      "context": "Daily Life",
+      "title": "Introducing Yourself",
+      "title_vi": "Giới thiệu bản thân",
+      "totalQuestions": 27,
+      "questions": [
+        {
+          "id": 1,
+          "question_en": "What's your full name?",
+          "question_vi": "Họ tên đầy đủ của bạn là gì?",
+          "answer_en": "My full name is [Name], but you can call me [Nickname].",
+          "answer_vi": "Tên đầy đủ của tôi là [Tên], nhưng bạn có thể gọi tôi là [Biệt danh].",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 2,
+          "question_en": "Where are you from?",
+          "question_vi": "Bạn đến từ đâu?",
+          "answer_en": "I'm originally from Dong Nai, Vietnam.",
+          "answer_vi": "Tôi đến từ Đồng Nai, Việt Nam.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 3,
+          "question_en": "Where do you currently live?",
+          "question_vi": "Hiện tại bạn sống ở đâu?",
+          "answer_en": "I currently live in Ho Chi Minh City.",
+          "answer_vi": "Hiện tại tôi sống ở Thành phố Hồ Chí Minh.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 4,
+          "question_en": "How old are you?",
+          "question_vi": "Bạn bao nhiêu tuổi?",
+          "answer_en": "I'm in my mid-twenties.",
+          "answer_vi": "Tôi đang ở độ tuổi giữa 20.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 5,
+          "question_en": "What's your nationality?",
+          "question_vi": "Quốc tịch của bạn là gì?",
+          "answer_en": "I'm Vietnamese.",
+          "answer_vi": "Tôi là người Việt Nam.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 6,
+          "question_en": "What do you do?",
+          "question_vi": "Bạn làm nghề gì?",
+          "answer_en": "I have a background in Data Science, and I've worked in software testing.",
+          "answer_vi": "Tôi có nền tảng về Khoa học dữ liệu và từng làm kiểm thử phần mềm.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 7,
+          "question_en": "What did you study?",
+          "question_vi": "Bạn đã học ngành gì?",
+          "answer_en": "I majored in Data Science at university.",
+          "answer_vi": "Tôi học chuyên ngành Khoa học dữ liệu ở đại học.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 8,
+          "question_en": "What's your educational background?",
+          "question_vi": "Trình độ học vấn của bạn là gì?",
+          "answer_en": "I have a bachelor's degree in Data Science.",
+          "answer_vi": "Tôi có bằng cử nhân Khoa học dữ liệu.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 9,
+          "question_en": "How would you describe yourself?",
+          "question_vi": "Bạn mô tả bản thân như thế nào?",
+          "answer_en": "I'd describe myself as independent, curious, and determined.",
+          "answer_vi": "Tôi sẽ mô tả mình là người độc lập, ham tìm hiểu và quyết tâm.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 10,
+          "question_en": "Are you an introverted or extroverted person?",
+          "question_vi": "Bạn là người hướng nội hay hướng ngoại?",
+          "answer_en": "I'm more introverted. I enjoy spending time alone, but I also like meaningful conversations.",
+          "answer_vi": "Tôi thiên về hướng nội. Tôi thích dành thời gian một mình nhưng cũng thích những cuộc trò chuyện có ý nghĩa.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 11,
+          "question_en": "What are your strengths?",
+          "question_vi": "Điểm mạnh của bạn là gì?",
+          "answer_en": "I'm responsible, patient, and willing to learn new things.",
+          "answer_vi": "Tôi có trách nhiệm, kiên nhẫn và sẵn sàng học hỏi những điều mới.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 12,
+          "question_en": "What are your weaknesses?",
+          "question_vi": "Điểm yếu của bạn là gì?",
+          "answer_en": "Sometimes I overthink things and find it difficult to make quick decisions.",
+          "answer_vi": "Đôi khi tôi suy nghĩ quá nhiều và cảm thấy khó đưa ra quyết định nhanh chóng.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 13,
+          "question_en": "How would your friends describe you?",
+          "question_vi": "Bạn bè sẽ mô tả bạn như thế nào?",
+          "answer_en": "They usually describe me as thoughtful, calm, and reliable.",
+          "answer_vi": "Họ thường mô tả tôi là người chu đáo, điềm tĩnh và đáng tin cậy.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 14,
+          "question_en": "Do you prefer working alone or in a team?",
+          "question_vi": "Bạn thích làm việc một mình hay theo nhóm?",
+          "answer_en": "I prefer working independently, but I can collaborate with others when necessary.",
+          "answer_vi": "Tôi thích làm việc độc lập nhưng vẫn có thể hợp tác với người khác khi cần thiết.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 15,
+          "question_en": "What are your hobbies?",
+          "question_vi": "Sở thích của bạn là gì?",
+          "answer_en": "I enjoy reading books, learning languages, and exploring new ideas.",
+          "answer_vi": "Tôi thích đọc sách, học ngôn ngữ và khám phá những ý tưởng mới.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 16,
+          "question_en": "What do you usually do in your free time?",
+          "question_vi": "Bạn thường làm gì khi rảnh?",
+          "answer_en": "I usually study English, watch educational videos, or go out for coffee.",
+          "answer_vi": "Tôi thường học tiếng Anh, xem video giáo dục hoặc đi uống cà phê.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 17,
+          "question_en": "What are you passionate about?",
+          "question_vi": "Bạn đam mê điều gì?",
+          "answer_en": "I'm passionate about languages, economics, and understanding how the world works.",
+          "answer_vi": "Tôi đam mê ngôn ngữ, kinh tế và tìm hiểu cách thế giới vận hành.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 18,
+          "question_en": "Do you enjoy traveling?",
+          "question_vi": "Bạn có thích du lịch không?",
+          "answer_en": "Yes. I enjoy exploring new places, experiencing different cultures, and meeting new people.",
+          "answer_vi": "Có. Tôi thích khám phá những địa điểm mới, trải nghiệm các nền văn hóa khác nhau và gặp gỡ những người mới.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 19,
+          "question_en": "What kind of people do you enjoy spending time with?",
+          "question_vi": "Bạn thích dành thời gian với kiểu người nào?",
+          "answer_en": "I enjoy spending time with open-minded people who have interesting perspectives.",
+          "answer_vi": "Tôi thích dành thời gian với những người cởi mở và có góc nhìn thú vị.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 20,
+          "question_en": "What kind of work experience do you have?",
+          "question_vi": "Bạn có kinh nghiệm làm việc trong lĩnh vực nào?",
+          "answer_en": "I have experience in software quality control, mainly testing web and mobile applications.",
+          "answer_vi": "Tôi có kinh nghiệm kiểm soát chất lượng phần mềm, chủ yếu kiểm thử ứng dụng web và di động.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 21,
+          "question_en": "What's your dream job?",
+          "question_vi": "Công việc mơ ước của bạn là gì?",
+          "answer_en": "I'd like to have a career that allows me to use languages, communicate internationally, and continuously learn.",
+          "answer_vi": "Tôi muốn có một công việc cho phép sử dụng ngôn ngữ, giao tiếp quốc tế và liên tục học hỏi.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 22,
+          "question_en": "What are your short-term goals?",
+          "question_vi": "Mục tiêu ngắn hạn của bạn là gì?",
+          "answer_en": "My short-term goal is to improve my English communication skills and find a stable job.",
+          "answer_vi": "Mục tiêu ngắn hạn của tôi là cải thiện kỹ năng giao tiếp tiếng Anh và tìm một công việc ổn định.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 23,
+          "question_en": "What are your long-term goals?",
+          "question_vi": "Mục tiêu dài hạn của bạn là gì?",
+          "answer_en": "My long-term goal is to study or work abroad, build an international career, and become financially independent.",
+          "answer_vi": "Mục tiêu dài hạn của tôi là học tập hoặc làm việc ở nước ngoài, xây dựng sự nghiệp quốc tế và độc lập tài chính.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 24,
+          "question_en": "Where do you see yourself in five years?",
+          "question_vi": "Bạn hình dung bản thân sẽ như thế nào trong 5 năm tới?",
+          "answer_en": "I hope to be living abroad, working in a meaningful career, and communicating confidently in English.",
+          "answer_vi": "Tôi hy vọng mình sẽ sống ở nước ngoài, làm một công việc có ý nghĩa và tự tin giao tiếp bằng tiếng Anh.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 25,
+          "question_en": "Why are you learning English?",
+          "question_vi": "Tại sao bạn học tiếng Anh?",
+          "answer_en": "I'm learning English because I want to communicate internationally, pursue further education, and access better career opportunities.",
+          "answer_vi": "Tôi học tiếng Anh vì muốn giao tiếp quốc tế, tiếp tục học lên và tiếp cận những cơ hội nghề nghiệp tốt hơn.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 26,
+          "question_en": "What motivates you in life?",
+          "question_vi": "Điều gì tạo động lực cho bạn trong cuộc sống?",
+          "answer_en": "I'm motivated by personal growth, new experiences, and the possibility of building a better future.",
+          "answer_vi": "Tôi có động lực từ sự phát triển bản thân, những trải nghiệm mới và khả năng xây dựng một tương lai tốt đẹp hơn.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 27,
+          "question_en": "What does success mean to you?",
+          "question_vi": "Thành công có ý nghĩa gì đối với bạn?",
+          "answer_en": "To me, success means having financial independence, freedom to make my own choices, and a meaningful life.",
+          "answer_vi": "Với tôi, thành công là có sự độc lập tài chính, tự do đưa ra lựa chọn của riêng mình và một cuộc sống ý nghĩa.",
+          "accepted_answers": [],
+          "required_keywords": []
+        }
+      ]
+    },
+    {
+      "id": "topic_02",
+      "context": "Daily Life",
+      "title": "Talking About Family",
+      "title_vi": "Nói về gia đình",
+      "totalQuestions": 25,
+      "questions": [
+        {
+          "id": 1,
+          "question_en": "Can you tell me about your family?",
+          "question_vi": "Bạn có thể kể cho tôi nghe về gia đình mình không?",
+          "answer_en": "I come from a small family. We are quite close, and we always try to support each other in our daily lives.",
+          "answer_vi": "Tôi xuất thân từ một gia đình nhỏ. Chúng tôi khá thân thiết và luôn cố gắng hỗ trợ nhau trong cuộc sống hằng ngày.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 2,
+          "question_en": "How many people are there in your family?",
+          "question_vi": "Gia đình bạn có bao nhiêu người?",
+          "answer_en": "There are four people in my family: my parents, my sibling, and me. We have different personalities, but we get along well.",
+          "answer_vi": "Gia đình tôi có bốn người: bố mẹ, anh/chị/em của tôi và tôi. Chúng tôi có tính cách khác nhau nhưng hòa thuận với nhau.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 3,
+          "question_en": "Who are you closest to in your family?",
+          "question_vi": "Bạn thân thiết với ai nhất trong gia đình?",
+          "answer_en": "I'm probably closest to my mother because she's understanding and easy to talk to. I can share my thoughts and personal problems with her.",
+          "answer_vi": "Có lẽ tôi thân thiết nhất với mẹ vì mẹ là người thấu hiểu và dễ trò chuyện. Tôi có thể chia sẻ suy nghĩ và những vấn đề cá nhân với mẹ.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 4,
+          "question_en": "What do your parents do?",
+          "question_vi": "Bố mẹ bạn làm nghề gì?",
+          "answer_en": "My parents have their own jobs and responsibilities. They've always worked hard to provide for the family and give us a comfortable life.",
+          "answer_vi": "Bố mẹ tôi đều có công việc và trách nhiệm riêng. Họ luôn làm việc chăm chỉ để chăm lo cho gia đình và mang lại cho chúng tôi cuộc sống đầy đủ.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 5,
+          "question_en": "Do you have any brothers or sisters?",
+          "question_vi": "Bạn có anh chị em không?",
+          "answer_en": "Yes, I do. Having siblings means I always have someone to share memories with, although we sometimes disagree with each other.",
+          "answer_vi": "Có. Có anh chị em nghĩa là tôi luôn có người để chia sẻ những kỷ niệm, mặc dù đôi khi chúng tôi cũng bất đồng với nhau.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 6,
+          "question_en": "What is your family like?",
+          "question_vi": "Gia đình bạn là một gia đình như thế nào?",
+          "answer_en": "My family is quite simple and traditional. We value honesty, respect, and family connections.",
+          "answer_vi": "Gia đình tôi khá giản dị và truyền thống. Chúng tôi coi trọng sự trung thực, tôn trọng và tình cảm gia đình.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 7,
+          "question_en": "How would you describe your mother?",
+          "question_vi": "Bạn sẽ miêu tả mẹ mình như thế nào?",
+          "answer_en": "My mother is caring, patient, and hardworking. She's always concerned about everyone's well-being and often puts her family's needs before her own.",
+          "answer_vi": "Mẹ tôi là người chu đáo, kiên nhẫn và chăm chỉ. Mẹ luôn quan tâm đến sức khỏe và cuộc sống của mọi người, thường đặt nhu cầu của gia đình lên trước bản thân.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 8,
+          "question_en": "How would you describe your father?",
+          "question_vi": "Bạn sẽ miêu tả bố mình như thế nào?",
+          "answer_en": "My father is responsible and practical. He doesn't always express his feelings, but he shows his love through his actions.",
+          "answer_vi": "Bố tôi là người có trách nhiệm và thực tế. Bố không phải lúc nào cũng thể hiện cảm xúc nhưng luôn thể hiện tình yêu thương qua hành động.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 9,
+          "question_en": "Who do you take after in your family?",
+          "question_vi": "Bạn giống ai nhất trong gia đình?",
+          "answer_en": "I think I take after my mother in terms of personality. We're both quite thoughtful and sometimes tend to overthink things.",
+          "answer_vi": "Tôi nghĩ mình giống mẹ về tính cách. Cả hai đều khá chu đáo và đôi khi có xu hướng suy nghĩ quá nhiều.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 10,
+          "question_en": "Do you spend much time with your family?",
+          "question_vi": "Bạn có dành nhiều thời gian cho gia đình không?",
+          "answer_en": "I try to spend as much time with my family as possible, especially during weekends. Even simple activities like having meals together help us stay connected.",
+          "answer_vi": "Tôi cố gắng dành nhiều thời gian nhất có thể cho gia đình, đặc biệt là vào cuối tuần. Ngay cả những hoạt động đơn giản như ăn cơm cùng nhau cũng giúp chúng tôi gắn kết.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 11,
+          "question_en": "What do you usually do together as a family?",
+          "question_vi": "Gia đình bạn thường làm gì cùng nhau?",
+          "answer_en": "We usually have meals together, watch TV, or go out for special occasions. These small moments help create lasting family memories.",
+          "answer_vi": "Chúng tôi thường ăn cùng nhau, xem TV hoặc đi chơi vào những dịp đặc biệt. Những khoảnh khắc nhỏ này giúp tạo nên những kỷ niệm gia đình lâu dài.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 12,
+          "question_en": "Do you have any family traditions?",
+          "question_vi": "Gia đình bạn có truyền thống nào không?",
+          "answer_en": "Yes. We usually get together during Lunar New Year and other important holidays. It's a great opportunity to reconnect with relatives and maintain family traditions.",
+          "answer_vi": "Có. Chúng tôi thường sum họp vào dịp Tết Nguyên đán và những ngày lễ quan trọng khác. Đây là cơ hội tuyệt vời để kết nối lại với họ hàng và duy trì truyền thống gia đình.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 13,
+          "question_en": "How do you celebrate birthdays in your family?",
+          "question_vi": "Gia đình bạn tổ chức sinh nhật như thế nào?",
+          "answer_en": "We usually have a small celebration at home or go out for dinner. We don't need anything fancy; spending time together is what matters most.",
+          "answer_vi": "Chúng tôi thường tổ chức một buổi tiệc nhỏ tại nhà hoặc ra ngoài ăn tối. Chúng tôi không cần điều gì quá cầu kỳ; dành thời gian bên nhau mới là điều quan trọng nhất.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 14,
+          "question_en": "What is your favorite family memory?",
+          "question_vi": "Kỷ niệm gia đình yêu thích nhất của bạn là gì?",
+          "answer_en": "One of my favorite memories is going on a family trip together. We had a lot of fun, took plenty of pictures, and enjoyed a break from our usual routines.",
+          "answer_vi": "Một trong những kỷ niệm yêu thích nhất của tôi là chuyến du lịch cùng gia đình. Chúng tôi đã có rất nhiều niềm vui, chụp nhiều ảnh và tận hưởng khoảng thời gian nghỉ ngơi khỏi những thói quen thường ngày.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 15,
+          "question_en": "Do you prefer spending time with your family or friends?",
+          "question_vi": "Bạn thích dành thời gian cho gia đình hay bạn bè hơn?",
+          "answer_en": "I enjoy both, but they offer different kinds of happiness. My friends bring excitement and new experiences, while my family gives me a sense of comfort and security.",
+          "answer_vi": "Tôi thích cả hai, nhưng mỗi bên mang lại một niềm vui khác nhau. Bạn bè mang đến sự hào hứng và những trải nghiệm mới, trong khi gia đình mang lại cho tôi cảm giác thoải mái và an toàn.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 16,
+          "question_en": "Do you often visit your relatives?",
+          "question_vi": "Bạn có thường xuyên đến thăm họ hàng không?",
+          "answer_en": "Not very often because everyone has their own schedule. However, we usually visit each other during holidays or important family occasions.",
+          "answer_vi": "Không quá thường xuyên vì mọi người đều có lịch trình riêng. Tuy nhiên, chúng tôi thường đến thăm nhau vào các dịp lễ hoặc sự kiện quan trọng của gia đình.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 17,
+          "question_en": "How do you keep in touch with your family when you're away?",
+          "question_vi": "Bạn giữ liên lạc với gia đình như thế nào khi ở xa?",
+          "answer_en": "I usually call or send messages through social media. Even a short conversation can make me feel closer to my family.",
+          "answer_vi": "Tôi thường gọi điện hoặc nhắn tin qua mạng xã hội. Ngay cả một cuộc trò chuyện ngắn cũng có thể khiến tôi cảm thấy gần gũi với gia đình hơn.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 18,
+          "question_en": "Do you sometimes argue with your family members?",
+          "question_vi": "Bạn có đôi khi tranh cãi với các thành viên trong gia đình không?",
+          "answer_en": "Of course. We sometimes have different opinions, especially when it comes to personal decisions. However, I believe communication and mutual respect can help us resolve conflicts.",
+          "answer_vi": "Tất nhiên. Đôi khi chúng tôi có những quan điểm khác nhau, đặc biệt là khi liên quan đến các quyết định cá nhân. Tuy nhiên, tôi tin rằng giao tiếp và sự tôn trọng lẫn nhau có thể giúp chúng tôi giải quyết mâu thuẫn.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 19,
+          "question_en": "How does your family support you?",
+          "question_vi": "Gia đình hỗ trợ bạn như thế nào?",
+          "answer_en": "My family supports me emotionally and mentally. They encourage me when I face difficulties and remind me not to give up on my goals.",
+          "answer_vi": "Gia đình hỗ trợ tôi về mặt cảm xúc và tinh thần. Họ động viên tôi khi gặp khó khăn và nhắc nhở tôi không từ bỏ mục tiêu của mình.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 20,
+          "question_en": "What have you learned from your family?",
+          "question_vi": "Bạn đã học được điều gì từ gia đình?",
+          "answer_en": "I've learned the importance of responsibility, patience, and unconditional love. My family has taught me that actions often speak louder than words.",
+          "answer_vi": "Tôi đã học được tầm quan trọng của trách nhiệm, sự kiên nhẫn và tình yêu thương vô điều kiện. Gia đình dạy tôi rằng hành động thường có ý nghĩa hơn lời nói.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 21,
+          "question_en": "Would you like to live with your family in the future?",
+          "question_vi": "Bạn có muốn sống cùng gia đình trong tương lai không?",
+          "answer_en": "I love my family, but I'd also like to experience living independently. I think having my own space would help me grow as a person.",
+          "answer_vi": "Tôi yêu gia đình mình nhưng cũng muốn trải nghiệm cuộc sống tự lập. Tôi nghĩ có không gian riêng sẽ giúp tôi trưởng thành hơn.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 22,
+          "question_en": "Would you move abroad if you had the opportunity?",
+          "question_vi": "Bạn có chuyển ra nước ngoài nếu có cơ hội không?",
+          "answer_en": "Yes, definitely. I'd love to study or work abroad to improve my language skills and experience a different culture. However, I'd still make an effort to stay connected with my family.",
+          "answer_vi": "Chắc chắn có. Tôi rất muốn học tập hoặc làm việc ở nước ngoài để cải thiện khả năng ngôn ngữ và trải nghiệm một nền văn hóa khác. Tuy nhiên, tôi vẫn sẽ cố gắng giữ liên lạc với gia đình.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 23,
+          "question_en": "Would you like to have a big or small family in the future?",
+          "question_vi": "Trong tương lai, bạn muốn có một gia đình đông con hay ít người?",
+          "answer_en": "I'd prefer a small family because I believe it would be easier to provide each family member with enough attention, care, and support.",
+          "answer_vi": "Tôi thích một gia đình nhỏ hơn vì tin rằng như vậy sẽ dễ dàng dành đủ sự quan tâm, chăm sóc và hỗ trợ cho từng thành viên.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 24,
+          "question_en": "What qualities are important in a happy family?",
+          "question_vi": "Những phẩm chất nào quan trọng để có một gia đình hạnh phúc?",
+          "answer_en": "I believe trust, respect, understanding, and effective communication are essential. Family members don't have to agree on everything, but they should always listen to each other.",
+          "answer_vi": "Tôi tin rằng sự tin tưởng, tôn trọng, thấu hiểu và giao tiếp hiệu quả là những yếu tố thiết yếu. Các thành viên trong gia đình không nhất thiết phải đồng ý với mọi thứ nhưng nên luôn lắng nghe nhau.",
+          "accepted_answers": [],
+          "required_keywords": []
+        },
+        {
+          "id": 25,
+          "question_en": "What does family mean to you?",
+          "question_vi": "Gia đình có ý nghĩa gì đối với bạn?",
+          "answer_en": "To me, family is a place where I can feel accepted and supported. It's not just about sharing the same home or bloodline; it's about being there for each other through good times and bad times.",
+          "answer_vi": "Với tôi, gia đình là nơi tôi cảm thấy được chấp nhận và hỗ trợ. Gia đình không chỉ là những người sống chung một nhà hay có cùng huyết thống mà còn là những người luôn ở bên nhau trong cả lúc vui vẻ lẫn khó khăn.",
+          "accepted_answers": [],
+          "required_keywords": []
+        }
+      ]
+    },
+    {
+      "id": "topic_03",
+      "context": "Daily Life",
+      "title": "Daily Routines",
+      "title_vi": "Thói quen hằng ngày",
+      "totalQuestions": 0,
+      "questions": []
+    },
+    {
+      "id": "topic_04",
+      "context": "Daily Life",
+      "title": "Talking About Hobbies",
+      "title_vi": "Sở thích cá nhân",
+      "totalQuestions": 0,
+      "questions": []
+    },
+    {
+      "id": "topic_05",
+      "context": "Daily Life",
+      "title": "Talking About the Weather",
+      "title_vi": "Trò chuyện về thời tiết",
+      "totalQuestions": 0,
+      "questions": []
+    },
+    {
+      "id": "topic_06",
+      "context": "Daily Life",
+      "title": "Making Plans",
+      "title_vi": "Lên kế hoạch",
+      "totalQuestions": 0,
+      "questions": []
+    },
+    {
+      "id": "topic_07",
+      "context": "Daily Life",
+      "title": "Talking About Feelings",
+      "title_vi": "Chia sẻ cảm xúc",
+      "totalQuestions": 0,
+      "questions": []
+    },
+    {
+      "id": "topic_08",
+      "context": "Daily Life",
+      "title": "Housework & Chores",
+      "title_vi": "Việc nhà",
+      "totalQuestions": 0,
+      "questions": []
+    },
+    {
+      "id": "topic_09",
+      "context": "Daily Life",
+      "title": "Shopping for Groceries",
+      "title_vi": "Mua thực phẩm",
+      "totalQuestions": 0,
+      "questions": []
+    },
+    {
+      "id": "topic_10",
+      "context": "Daily Life",
+      "title": "Inviting Friends Over",
+      "title_vi": "Mời bạn bè đến nhà",
+      "totalQuestions": 0,
+      "questions": []
+    },
+    {
+      "id": "topic_11",
+      "context": "Food & Dining",
+      "title": "At a Coffee Shop",
+      "title_vi": "Gọi đồ uống tại quán cà phê",
+      "totalQuestions": 0,
+      "questions": []
+    },
+    {
+      "id": "topic_12",
+      "context": "Food & Dining",
+      "title": "At a Restaurant",
+      "title_vi": "Gọi món tại nhà hàng",
+      "totalQuestions": 0,
+      "questions": []
+    },
+    {
+      "id": "topic_13",
+      "context": "Food & Dining",
+      "title": "Ordering Food Delivery",
+      "title_vi": "Đặt đồ ăn giao tận nơi",
+      "totalQuestions": 0,
+      "questions": []
+    },
+    {
+      "id": "topic_14",
+      "context": "Food & Dining",
+      "title": "Cooking at Home",
+      "title_vi": "Nấu ăn tại nhà",
+      "totalQuestions": 0,
+      "questions": []
+    },
+    {
+      "id": "topic_15",
+      "context": "Food & Dining",
+      "title": "Talking About Food Preferences",
+      "title_vi": "Sở thích ăn uống",
+      "totalQuestions": 0,
+      "questions": []
+    },
+    {
+      "id": "topic_16",
+      "context": "Food & Dining",
+      "title": "Complaining About Food",
+      "title_vi": "Phàn nàn về món ăn, dịch vụ",
+      "totalQuestions": 0,
+      "questions": []
+    }
+  ]
+}

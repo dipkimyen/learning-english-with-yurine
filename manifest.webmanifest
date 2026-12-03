@@ -1,0 +1,9 @@
+{
+  "name": "English Learning Offline",
+  "short_name": "English Learn",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f8fc",
+  "theme_color": "#f7f8fc",
+  "icons": []
+}
