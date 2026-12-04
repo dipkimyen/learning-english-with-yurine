@@ -6,11 +6,16 @@
   --line: rgba(26, 32, 53, 0.1);
   --surface: rgba(255, 255, 255, 0.86);
   --surface-hover: rgba(255, 255, 255, 0.96);
-  --purple: #5849d6;
-  --purple-soft: rgba(88, 73, 214, 0.11);
+
+  /* Màu mặc định: xám */
+  --purple: #858b98;
+  --purple-soft: rgba(133, 139, 152, 0.12);
+
+  /* Màu hoàn thành: xanh lá */
   --green: #147d55;
   --green-soft: rgba(20, 125, 85, 0.14);
   --green-border: rgba(20, 125, 85, 0.36);
+
   --shadow: 0 10px 28px rgba(17, 23, 48, 0.08);
   --shadow-hover: 0 14px 34px rgba(17, 23, 48, 0.13);
 }
@@ -30,6 +35,7 @@ body {
   line-height: 1.45;
 }
 
+/* Container */
 .container {
   max-width: 920px;
   margin: 0 auto;
@@ -67,7 +73,7 @@ body {
   font-weight: 700;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: var(--purple);
+  color: var(--muted);
   padding: 3px 10px;
   backdrop-filter: blur(6px);
   -webkit-backdrop-filter: blur(6px);
@@ -106,7 +112,7 @@ body {
 .lesson-row:hover,
 .context-row-btn:hover {
   background: var(--surface-hover);
-  border-color: rgba(88, 73, 214, 0.28);
+  border-color: rgba(133, 139, 152, 0.35);
   box-shadow: var(--shadow-hover);
   transform: translateY(-1px);
 }
@@ -141,11 +147,12 @@ body {
   opacity: 0.72;
 }
 
+/* Tỷ lệ tiến độ mặc định: xám */
 .lesson-ratio,
 .context-count {
   font-size: 12px;
   font-weight: 700;
-  color: var(--purple);
+  color: var(--muted);
   background: var(--purple-soft);
   padding: 4px 10px;
   border-radius: 999px;
@@ -153,10 +160,11 @@ body {
   flex-shrink: 0;
 }
 
+/* Thanh tiến độ mặc định: xám */
 .progress-track {
   width: 100%;
   height: 6px;
-  background: rgba(88, 73, 214, 0.12);
+  background: rgba(133, 139, 152, 0.16);
   border-radius: 999px;
   margin-top: 12px;
   overflow: hidden;
@@ -165,12 +173,34 @@ body {
 .progress-fill {
   height: 100%;
   width: 0;
-  background: linear-gradient(90deg, var(--purple), #8c7ef0);
+  background: linear-gradient(90deg, #858b98, #b0b5bf);
   border-radius: 999px;
-  transition: width 0.28s ease;
+  transition: width 0.28s ease, background 0.28s ease;
 }
 
-/* Thẻ chủ đề nhỏ & trạng thái Pass */
+/* Chủ đề hoàn thành: xanh lá */
+.topic-item-btn.passed {
+  background: var(--green-soft);
+  border-color: var(--green-border);
+  color: var(--green);
+}
+
+.topic-item-btn.passed .title-vi,
+.topic-item-btn.passed .muted,
+.topic-item-btn.passed .small {
+  color: var(--green);
+  opacity: 0.85;
+}
+
+.topic-item-btn.passed .progress-track {
+  background: rgba(20, 125, 85, 0.13);
+}
+
+.topic-item-btn.passed .progress-fill {
+  background: linear-gradient(90deg, #147d55, #36b37e);
+}
+
+/* Thẻ chủ đề nhỏ */
 .card {
   width: 100%;
   border: 1px solid var(--line);
@@ -202,29 +232,18 @@ body {
   transform: translateY(-1px);
 }
 
-.topic-item-btn.passed {
-  background: var(--green-soft);
-  border-color: var(--green-border);
-  color: var(--green);
-}
-
-.topic-item-btn.passed .title-vi,
-.topic-item-btn.passed .muted,
-.topic-item-btn.passed .small {
-  color: var(--green);
-  opacity: 0.85;
-}
-
+/* Nhãn trạng thái mặc định: xám */
 .pass-tag {
   font-size: 12px;
   font-weight: 700;
   padding: 4px 10px;
   border-radius: 999px;
-  background: rgba(26, 32, 53, 0.06);
+  background: rgba(133, 139, 152, 0.14);
   color: var(--muted);
   flex-shrink: 0;
 }
 
+/* Nhãn PASS: xanh lá */
 .topic-item-btn.passed .pass-tag {
   background: rgba(20, 125, 85, 0.2);
   color: var(--green);
@@ -236,6 +255,7 @@ body {
   color: var(--muted);
 }
 
+/* Buttons */
 .btn {
   border: 1px solid var(--line);
   border-radius: 11px;
@@ -249,9 +269,9 @@ body {
 }
 
 .btn.primary {
-  background: var(--purple);
+  background: #106644;
   color: #fff;
-  border-color: var(--purple);
+  border-color: #106644;
 }
 
 .btn:hover {
@@ -264,7 +284,7 @@ body {
   border-radius: 10px;
   padding: 8px 14px;
   background: var(--surface-hover);
-  color: var(--purple);
+  color: var(--muted);
   font: 700 13px 'Manrope', sans-serif;
   cursor: pointer;
   box-shadow: var(--shadow);
@@ -274,6 +294,7 @@ body {
   display: none !important;
 }
 
+/* Tiêu đề phụ */
 body > h3 {
   display: block;
   width: fit-content;
@@ -288,9 +309,9 @@ body > h3 {
   color: var(--ink);
   backdrop-filter: blur(6px);
   -webkit-backdrop-filter: blur(6px);
-  text-shadow: 0 1px 12px rgba(255, 255, 255, 0.85);
 }
 
+/* Toast */
 .toast {
   position: fixed;
   bottom: 20px;
@@ -312,9 +333,17 @@ body > h3 {
   transform: translate(-50%, 0);
 }
 
+/* Trạng thái hoàn thành 100% */
+.topic-item-btn.passed .pass-tag {
+  background: rgba(20, 125, 85, 0.2);
+  color: var(--green);
+}
+
 @media (max-width: 650px) {
   body {
-    background-attachment: scroll;
+    background-attachment: fixed;
+    background-position: center center;
+    background-size: cover;
   }
 
   .container {
@@ -327,3 +356,34 @@ body > h3 {
     padding: 14px 16px;
   }
 }
+
+/* Ô câu hỏi hoặc câu trả lời đã hoàn thành */
+.passed-cell {
+  background: var(--green-soft);
+  color: var(--green);
+  border-radius: 8px;
+}
+
+.passed-cell strong {
+  color: var(--green);
+}
+
+.passed-cell .muted {
+  color: var(--green);
+  opacity: 0.85;
+}
+
+/* Button Study màu xanh lá */
+.btn.study-btn {
+  background: var(--green);
+  color: #fff;
+  border: 1px solid var(--green);
+  font-weight: 700;
+}
+
+.btn.study-btn:hover {
+  background: #106644;
+  border-color: #106644;
+  filter: none;
+}
+

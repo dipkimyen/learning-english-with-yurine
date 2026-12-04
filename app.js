@@ -72,14 +72,6 @@ function getPassedCount(topic) {
   return getTopicProgress(topic).length;
 }
 
-function getTopicTotal(topic) {
-  return topic.questions.length * 2;
-}
-
-function isTopicCompleted(topic) {
-  return getPassedCount(topic) >= getTopicTotal(topic);
-}
-
 function markSentencePassed(topic, task) {
   if (!progress[topic.id]) {
     progress[topic.id] = {
@@ -109,7 +101,7 @@ function getPassedCount(topic) {
 }
 
 function getTopicTotal(topic) {
-  return topic.questions.length;
+  return topic.questions.length*2;
 }
 
 function isTopicCompleted(topic) {
@@ -374,6 +366,7 @@ function renderTopics() {
       ${context.topics.map(topic => {
         const total = getTopicTotal(topic);
         const passed = getPassedCount(topic);
+
         const percent = total
           ? Math.round(passed / total * 100)
           : 0;
@@ -386,6 +379,7 @@ function renderTopics() {
             data-topic="${escapeHTML(topic.id)}"
           >
             <div style="flex:1;min-width:0">
+
               <div class="lesson-names">
                 <span class="lesson-name-en">
                   ${escapeHTML(topic.title)}
@@ -403,11 +397,14 @@ function renderTopics() {
                   style="width:${percent}%"
                 ></div>
               </div>
+
             </div>
 
-            <span class="pass-tag">
-              ${completed ? "PASS" : `${percent}%`}
-            </span>
+            ${completed
+              ? `<span class="pass-tag">PASS</span>`
+              : ""
+            }
+
           </button>
         `;
       }).join("")}
@@ -455,7 +452,9 @@ function renderTopicDetail() {
 
       <div class="section-heading" style="margin-top:20px">
         <h2>${escapeHTML(topic.title)}</h2>
-        <p class="muted">${passed}/${total} Passed</p>
+        <p class="muted" id="topicProgressLabel">
+          ${passed}/${total} sentences
+        </p>
       </div>
     </div>
 
@@ -465,7 +464,8 @@ function renderTopicDetail() {
       <div class="card" style="padding:16px;overflow-x:auto">
         <table style="
           width:100%;
-          border-collapse:collapse;
+          border-collapse:separate;
+          border-spacing:0 8px;
           min-width:520px;
           font-size:13px;
         ">
@@ -473,7 +473,6 @@ function renderTopicDetail() {
             <tr>
               <th style="padding:12px;text-align:left">Question</th>
               <th style="padding:12px;text-align:left">Answer</th>
-              <th style="padding:12px;text-align:center">Status</th>
             </tr>
           </thead>
 
@@ -487,35 +486,32 @@ function renderTopicDetail() {
                 id: `${question.id}_answer`
               });
 
-              const done = questionPassed && answerPassed;
-
               return `
-                <tr style="
-                  border-top:1px solid var(--line);
-                  background:${done ? "rgba(20,125,85,.07)" : "transparent"};
-                ">
-                  <td style="padding:12px;vertical-align:top">
-                    <strong>${index + 1}. ${escapeHTML(question.question_en)}</strong>
+                <tr>
+                  <td
+                    class="question-cell ${questionPassed ? "passed-cell" : ""}"
+                    data-question-index="${index}"
+                    style="padding:12px;vertical-align:top;border-top:1px solid var(--line)"
+                  >
+                    <strong>
+                      ${index + 1}. ${escapeHTML(question.question_en)}
+                    </strong>
+
                     <div class="muted" style="margin-top:5px">
                       ${escapeHTML(question.question_vi)}
                     </div>
                   </td>
 
-                  <td style="padding:12px;vertical-align:top">
+                  <td
+                    class="answer-cell ${answerPassed ? "passed-cell" : ""}"
+                    data-answer-index="${index}"
+                    style="padding:12px;vertical-align:top;border-top:1px solid var(--line)"
+                  >
                     ${escapeHTML(question.answer_en)}
+
                     <div class="muted" style="margin-top:5px">
                       ${escapeHTML(question.answer_vi)}
                     </div>
-                  </td>
-
-                  <td style="padding:12px;text-align:center">
-                    <span style="
-                      color:${done ? "var(--green)" : "var(--muted)"};
-                      font-weight:700;
-                    ">
-                      ${done ? "✓ PASS" :
-                      `${Number(questionPassed) + Number(answerPassed)}/2`}
-                    </span>
                   </td>
                 </tr>
               `;
@@ -529,7 +525,7 @@ function renderTopicDetail() {
         justify-content:center;
         margin:24px 0 10px;
       ">
-        <button class="btn primary" id="studyButton">
+        <button class="btn study-btn" id="studyButton">
           ${isTopicCompleted(topic) ? "Study Again" : "Study"}
         </button>
       </div>
@@ -966,6 +962,7 @@ function finishStudy() {
   document.getElementById("studyAgain").onclick = startStudy;
 
   renderTopicProgress();
+  updateTopicTable();
 }
 
 
@@ -996,6 +993,49 @@ function renderTopicProgress() {
       }
     });
   }
+}
+
+function updateTopicTable() {
+  if (!currentTopic) return;
+
+  const topic = currentTopic;
+
+  const total = getTopicTotal(topic);
+  const passed = getPassedCount(topic);
+
+  // Cập nhật tổng tiến độ
+  const progressLabel = document.getElementById("topicProgressLabel");
+
+  if (progressLabel) {
+    progressLabel.textContent = `${passed}/${total} sentences`;
+  }
+
+  // Cập nhật màu từng ô Question và Answer
+  topic.questions.forEach((question, index) => {
+    const questionPassed = isSentencePassed(topic, {
+      id: `${question.id}_question`
+    });
+
+    const answerPassed = isSentencePassed(topic, {
+      id: `${question.id}_answer`
+    });
+
+    const questionCell = document.querySelector(
+      `[data-question-index="${index}"]`
+    );
+
+    const answerCell = document.querySelector(
+      `[data-answer-index="${index}"]`
+    );
+
+    if (questionCell) {
+      questionCell.classList.toggle("passed-cell", questionPassed);
+    }
+
+    if (answerCell) {
+      answerCell.classList.toggle("passed-cell", answerPassed);
+    }
+  });
 }
 
 // ===============================
